@@ -1,0 +1,16 @@
+# Static site: no build step, publish the repo root.
+[build]
+  publish = "."
+  command = ""
+
+# Redirect www to the apex domain (primary is mallayca.com)
+[[redirects]]
+  from = "https://www.mallayca.com/*"
+  to = "https://mallayca.com/:splat"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
