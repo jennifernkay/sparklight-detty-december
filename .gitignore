@@ -8,3 +8,7 @@ build/
 .netlify/
 .claude/
 .impeccable/
+
+# Design references kept locally, not part of the site
+Claude outputs/
+WhatsApp Image*
